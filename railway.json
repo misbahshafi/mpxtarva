@@ -1,0 +1,15 @@
+{
+  "build": {
+    "builder": "Docker"
+  },
+  "deploy": {
+    "healthcheckPath": "/health",
+    "restartPolicyType": "ON_FAILURE"
+  },
+  "variables": {
+    "PORT": "3000",
+    "KEEPA_API_KEY": ""
+  }
+}
+
+

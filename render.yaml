@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: product-agent-backend
+    env: docker
+    plan: free
+    autoDeploy: true
+    envVars:
+      - key: PORT
+        value: 3000
+      - key: KEEPA_API_KEY
+        sync: false
+
+
